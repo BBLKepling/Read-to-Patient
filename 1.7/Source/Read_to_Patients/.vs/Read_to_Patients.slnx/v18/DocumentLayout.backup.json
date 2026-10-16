@@ -1,0 +1,155 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\Read-to-Patient\\1.7\\Source\\Read_to_Patients\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4B016751-3901-4F2C-BD77-5D2171988C04}|Read_to_Patients.csproj|c:\\program files (x86)\\steam\\steamapps\\common\\rimworld\\mods\\read-to-patient\\1.7\\source\\read_to_patients\\jobdriver_patientlisten.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B016751-3901-4F2C-BD77-5D2171988C04}|Read_to_Patients.csproj|solutionrelative:jobdriver_patientlisten.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B016751-3901-4F2C-BD77-5D2171988C04}|Read_to_Patients.csproj|c:\\program files (x86)\\steam\\steamapps\\common\\rimworld\\mods\\read-to-patient\\1.7\\source\\read_to_patients\\jobdriver_patientstory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B016751-3901-4F2C-BD77-5D2171988C04}|Read_to_Patients.csproj|solutionrelative:jobdriver_patientstory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B016751-3901-4F2C-BD77-5D2171988C04}|Read_to_Patients.csproj|c:\\program files (x86)\\steam\\steamapps\\common\\rimworld\\mods\\read-to-patient\\1.7\\source\\read_to_patients\\readtopatientsdefof.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B016751-3901-4F2C-BD77-5D2171988C04}|Read_to_Patients.csproj|solutionrelative:readtopatientsdefof.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B016751-3901-4F2C-BD77-5D2171988C04}|Read_to_Patients.csproj|c:\\program files (x86)\\steam\\steamapps\\common\\rimworld\\mods\\read-to-patient\\1.7\\source\\read_to_patients\\readtopatientsutility.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B016751-3901-4F2C-BD77-5D2171988C04}|Read_to_Patients.csproj|solutionrelative:readtopatientsutility.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B016751-3901-4F2C-BD77-5D2171988C04}|Read_to_Patients.csproj|c:\\program files (x86)\\steam\\steamapps\\common\\rimworld\\mods\\read-to-patient\\1.7\\source\\read_to_patients\\tale_doublepawnandthing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B016751-3901-4F2C-BD77-5D2171988C04}|Read_to_Patients.csproj|solutionrelative:tale_doublepawnandthing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B016751-3901-4F2C-BD77-5D2171988C04}|Read_to_Patients.csproj|c:\\program files (x86)\\steam\\steamapps\\common\\rimworld\\mods\\read-to-patient\\1.7\\source\\read_to_patients\\workgiver_patientstory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B016751-3901-4F2C-BD77-5D2171988C04}|Read_to_Patients.csproj|solutionrelative:workgiver_patientstory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B016751-3901-4F2C-BD77-5D2171988C04}|Read_to_Patients.csproj|c:\\program files (x86)\\steam\\steamapps\\common\\rimworld\\mods\\read-to-patient\\1.7\\source\\read_to_patients\\read_to_patients.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{4B016751-3901-4F2C-BD77-5D2171988C04}|Read_to_Patients.csproj|solutionrelative:read_to_patients.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B016751-3901-4F2C-BD77-5D2171988C04}|Read_to_Patients.csproj|c:\\program files (x86)\\steam\\steamapps\\common\\rimworld\\mods\\read-to-patient\\1.7\\source\\read_to_patients\\read_to_patients.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{4B016751-3901-4F2C-BD77-5D2171988C04}|Read_to_Patients.csproj|solutionrelative:read_to_patients.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "WorkGiver_PatientStory.cs",
+              "DocumentMoniker": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\Read-to-Patient\\1.7\\Source\\Read_to_Patients\\WorkGiver_PatientStory.cs",
+              "RelativeDocumentMoniker": "WorkGiver_PatientStory.cs",
+              "ToolTip": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\Read-to-Patient\\1.7\\Source\\Read_to_Patients\\WorkGiver_PatientStory.cs",
+              "RelativeToolTip": "WorkGiver_PatientStory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAABrAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-16T03:48:51.279Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Tale_DoublePawnAndThing.cs",
+              "DocumentMoniker": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\Read-to-Patient\\1.7\\Source\\Read_to_Patients\\Tale_DoublePawnAndThing.cs",
+              "RelativeDocumentMoniker": "Tale_DoublePawnAndThing.cs",
+              "ToolTip": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\Read-to-Patient\\1.7\\Source\\Read_to_Patients\\Tale_DoublePawnAndThing.cs",
+              "RelativeToolTip": "Tale_DoublePawnAndThing.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-16T03:48:28.233Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ReadToPatientsUtility.cs",
+              "DocumentMoniker": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\Read-to-Patient\\1.7\\Source\\Read_to_Patients\\ReadToPatientsUtility.cs",
+              "RelativeDocumentMoniker": "ReadToPatientsUtility.cs",
+              "ToolTip": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\Read-to-Patient\\1.7\\Source\\Read_to_Patients\\ReadToPatientsUtility.cs",
+              "RelativeToolTip": "ReadToPatientsUtility.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-16T03:47:53.347Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ReadToPatientsDefOf.cs",
+              "DocumentMoniker": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\Read-to-Patient\\1.7\\Source\\Read_to_Patients\\ReadToPatientsDefOf.cs",
+              "RelativeDocumentMoniker": "ReadToPatientsDefOf.cs",
+              "ToolTip": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\Read-to-Patient\\1.7\\Source\\Read_to_Patients\\ReadToPatientsDefOf.cs",
+              "RelativeToolTip": "ReadToPatientsDefOf.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-16T03:47:31.309Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "JobDriver_PatientStory.cs",
+              "DocumentMoniker": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\Read-to-Patient\\1.7\\Source\\Read_to_Patients\\JobDriver_PatientStory.cs",
+              "RelativeDocumentMoniker": "JobDriver_PatientStory.cs",
+              "ToolTip": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\Read-to-Patient\\1.7\\Source\\Read_to_Patients\\JobDriver_PatientStory.cs",
+              "RelativeToolTip": "JobDriver_PatientStory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-16T03:46:54.532Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Read_to_Patients",
+              "DocumentMoniker": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\Read-to-Patient\\1.7\\Source\\Read_to_Patients\\Read_to_Patients.csproj",
+              "RelativeDocumentMoniker": "Read_to_Patients.csproj",
+              "ToolTip": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\Read-to-Patient\\1.7\\Source\\Read_to_Patients\\Read_to_Patients.csproj",
+              "RelativeToolTip": "Read_to_Patients.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-10-16T03:44:53.768Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Read_to_Patients",
+              "DocumentMoniker": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\Read-to-Patient\\1.7\\Source\\Read_to_Patients\\Read_to_Patients.csproj",
+              "RelativeDocumentMoniker": "Read_to_Patients.csproj",
+              "ToolTip": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\Read-to-Patient\\1.7\\Source\\Read_to_Patients\\Read_to_Patients.csproj",
+              "RelativeToolTip": "Read_to_Patients.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-10-16T03:44:51.616Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "JobDriver_PatientListen.cs",
+              "DocumentMoniker": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\Read-to-Patient\\1.7\\Source\\Read_to_Patients\\JobDriver_PatientListen.cs",
+              "RelativeDocumentMoniker": "JobDriver_PatientListen.cs",
+              "ToolTip": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\Read-to-Patient\\1.7\\Source\\Read_to_Patients\\JobDriver_PatientListen.cs",
+              "RelativeToolTip": "JobDriver_PatientListen.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-16T03:44:12.187Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

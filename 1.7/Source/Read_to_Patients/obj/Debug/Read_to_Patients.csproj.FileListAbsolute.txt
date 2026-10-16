@@ -1,0 +1,13 @@
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\Read-to-Patient\1.7\Assemblies\Debug\Read_to_Patients.dll
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\Read-to-Patient\1.7\Assemblies\Debug\Read_to_Patients.pdb
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\Read-to-Patient\1.7\Source\Read_to_Patients\obj\Debug\Read_to_Patients.csproj.AssemblyReference.cache
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\Read-to-Patient\1.7\Source\Read_to_Patients\obj\Debug\Read_to_Patients.GeneratedMSBuildEditorConfig.editorconfig
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\Read-to-Patient\1.7\Source\Read_to_Patients\obj\Debug\Read_to_Patients.AssemblyInfoInputs.cache
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\Read-to-Patient\1.7\Source\Read_to_Patients\obj\Debug\Read_to_Patients.AssemblyInfo.cs
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\Read-to-Patient\1.7\Source\Read_to_Patients\obj\Debug\Read_to_Patients.csproj.CoreCompileInputs.cache
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\Read-to-Patient\1.7\Source\Read_to_Patients\obj\Debug\Read_to_Patients.sourcelink.json
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\Read-to-Patient\1.7\Source\Read_to_Patients\obj\Debug\Read_to_Patients.dll
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\Read-to-Patient\1.7\Source\Read_to_Patients\obj\Debug\refint\Read_to_Patients.dll
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\Read-to-Patient\1.7\Source\Read_to_Patients\obj\Debug\Read_to_Patients.pdb
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\Read-to-Patient\1.7\Source\Read_to_Patients\obj\Debug\ref\Read_to_Patients.dll
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\Read-to-Patient\1.7\Source\Read_to_Patients\obj\Debug\Read_to_.5BF175E2.Up2Date
